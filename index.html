@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Lucaxx Script</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    display: flex;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* MENU */
+.menu {
+    width: 240px;
+    background-color: black;
+    border-right: 2px solid red;
+    padding: 20px;
+}
+
+.menu h2 {
+    color: red;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px red;
+}
+
+.menu button {
+    width: 100%;
+    background: none;
+    border: 2px solid red;
+    color: red;
+    padding: 14px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: 0 0 12px red;
+    transition: 0.3s;
+}
+
+.menu button:hover {
+    box-shadow: 0 0 25px red;
+    transform: scale(1.05);
+}
+
+/* CONTEÚDO */
+.conteudo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* TÍTULO */
+.titulo-principal {
+    color: red;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px red, 0 0 30px red;
+}
+
+/* QUADRADOS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    gap: 20px;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border: 2px solid rgba(255, 0, 0, 0.8);
+    border-radius: 18px; /* deixa arredondado */
+    background-color: black;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    padding: 12px;
+    box-shadow: 0 0 8px rgba(255, 0, 0, 0.4);
+}
+
+.box:hover {
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.8),
+        0 0 35px rgba(255, 0, 0, 0.6);
+    transform: scale(1.07);
+}
+
+.box:hover {
+    box-shadow: 0 0 25px red, 0 0 50px red;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<div class="menu">
+    <h2>MENU</h2>
+    <button onclick="mostrarScripts()">Scripts</button>
+    <button onclick="mostrarExecutores()">Executores</button>
+</div>
+
+<!-- CONTEÚDO -->
+<div class="conteudo">
+    <div id="titulo" class="titulo-principal">Lucaxx Script</div>
+
+    <div class="grid">
+        <div class="box" id="box1" onclick="clicarBox1()"></div>
+        <div class="box" id="box2" onclick="clicarBox2()"></div>
+        <div class="box" id="box3" onclick="clicarBox3()"></div>
+        <div class="box" id="box4"></div>
+        <div class="box" id="box5"></div>
+        <div class="box" id="box6"></div>
+    </div>
+</div>
+
+<script>
+let modoAtual = "scripts";
+
+const titulo = document.getElementById("titulo");
+const box1 = document.getElementById("box1");
+const box2 = document.getElementById("box2");
+const box3 = document.getElementById("box3");
+const box4 = document.getElementById("box4");
+const box5 = document.getElementById("box5");
+const box6 = document.getElementById("box6");
+
+function mostrarScripts() {
+    modoAtual = "scripts";
+    titulo.innerText = "Lucaxx Script";
+
+    box1.innerText = "Script roube um brainrot";
+    box2.innerText = "Script 99 noites na floresta";
+    box3.innerText = "Script para jogos de tiro";
+    box4.innerText = "Esperando novidades";
+    box5.innerText = "Esperando novidades";
+    box6.innerText = "Esperando novidades";
+}
+
+function mostrarExecutores() {
+    modoAtual = "executores";
+    titulo.innerText = "Lucaxx Executores";
+
+    box1.innerText = "Xeno Atualizado";
+    box2.innerText = "Solara Atualizado";
+    box3.innerText = "Delta Atualizado";
+    box4.innerText = "Esperando novidades";
+    box5.innerText = "Esperando novidades";
+    box6.innerText = "Esperando novidades";
+}
+
+function clicarBox1() {
+    if (modoAtual === "executores") {
+        window.open("https://xeno.now/", "_blank");
+    }
+    if (modoAtual === "scripts") {
+        window.open("https://pastebin.com/WAswfRQh", "_blank");
+    }
+}
+
+function clicarBox2() {
+    if (modoAtual === "executores") {
+        window.open("https://getsolara.dev/", "_blank");
+    }
+    if (modoAtual === "scripts") {
+        window.open("https://pastebin.com/JPjzQgxe", "_blank");
+    }
+}
+
+function clicarBox3() {
+    if (modoAtual === "executores") {
+        window.open(
+            "https://www.mediafire.com/file/3remnj90m5cqg39/Delta-Executor-v2.703+(1).apk/file",
+            "_blank"
+        );
+    }
+    if (modoAtual === "scripts") {
+        window.open("https://pastebin.com/dAvGYTpH", "_blank");
+    }
+}
+
+/* inicia já em scripts */
+mostrarScripts();
+</script>
+
+</body>
+  </html>
